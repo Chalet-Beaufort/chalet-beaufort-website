@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chalet Beaufort · Saint-Martin-de-Belleville</title>
+<meta name="claude:search" content="Website for Chalet Beaufort, a four-bedroom holiday chalet in Saint-Martin-de-Belleville in the French Alps. Visitors read about the chalet, its hot tub and mountain-view balcony, and check availability and book directly through an online booking calendar. Alpine, warm wood-and-snow look; similar to a ski chalet rental landing page. A second Resort Information tab covers the village map, ski passes, hire and lessons, restaurants and bars, and local tips for Saint-Martin-de-Belleville.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf6f0;--surface:#fffdf9;--text:#2e2620;--muted:#7a6c60;--accent:#2f6b9f;--warm:#b0643a;--accent-text:#fff;--line:#e8dfd3;--hero1:#1f4670;--hero2:#f1cfae;--sans:"Jost","Helvetica Neue",Arial,sans-serif;--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17120f;--surface:#211a16;--text:#f0e8df;--muted:#b0a091;--accent:#7fb8ea;--warm:#e29a68;--accent-text:#0a1a2b;--line:#3a2f27;--hero1:#1c2735;--hero2:#7a5f58}}
+:root[data-theme="dark"]{--bg:#17120f;--surface:#211a16;--text:#f0e8df;--muted:#b0a091;--accent:#7fb8ea;--warm:#e29a68;--accent-text:#0a1a2b;--line:#3a2f27;--hero1:#1c2735;--hero2:#7a5f58}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:300 17px/1.75 var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:500}
+nav,.btn,.facts,.gal figcaption,.ph{font-family:var(--sans)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+header{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+nav{display:flex;justify-content:space-between;align-items:center;height:64px;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+nav b{font-weight:500;letter-spacing:.28em}
+nav a{color:var(--muted);text-decoration:none;margin-left:26px}
+nav a:hover{color:var(--accent)}
+.hero{background:linear-gradient(180deg,var(--hero1),#6fa3d3 58%,var(--hero2));color:#fff;padding:140px 0 130px;text-align:center}
+.hero h1{font-size:clamp(2.8rem,9vw,5.2rem);font-weight:400;margin:0 0 14px;letter-spacing:.02em;line-height:1.05}
+.hero p{font-size:1.1rem;font-weight:300;max-width:520px;margin:0 auto 38px;letter-spacing:.03em}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-text);padding:14px 32px;border-radius:2px;text-decoration:none;font-weight:400;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin:6px}
+.hero .btn{background:#fff;color:var(--hero1)}
+.btn.alt,.hero .btn.alt{background:transparent;border:1px solid currentColor;color:inherit;padding:13px 31px}
+section{padding:84px 0}
+h2{font-size:2.3rem;margin:0 0 22px;letter-spacing:.01em}
+h2::after{content:"";display:block;width:44px;height:1px;background:var(--warm);margin-top:14px}
+.book h2::after{margin-left:auto;margin-right:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0 36px}
+.card{background:transparent;border:0;border-top:1px solid var(--line);padding:22px 0 26px}
+.card h3{margin:0 0 4px;font-size:1.35rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 24px;max-width:520px;margin:0 0 30px;padding:0;list-style:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}@media (max-width:480px){.facts{font-size:10px;letter-spacing:.1em}}
+.facts li strong{display:block;font:400 2.6rem/1.1 var(--serif);letter-spacing:0;text-transform:none;color:var(--accent)}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.ph{aspect-ratio:4/3;border-radius:2px;background:var(--surface);border:1px dashed var(--line);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px;text-align:center;padding:10px}
+.book{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center}
+.gal figure{margin:0;cursor:zoom-in}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 40%;border-radius:2px;display:block;background:var(--line)}
+.gal figcaption{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.hero.has-img{background-size:cover;background-position:center}
+#lb{position:fixed;inset:0;background:rgba(20,13,9,.93);display:none;align-items:center;justify-content:center;z-index:20;padding:16px;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:2px}
+.links{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.dd{position:relative;display:inline-flex;align-items:center;height:64px;margin-left:26px}
+.ddb{font:inherit;letter-spacing:inherit;text-transform:inherit;color:var(--muted);background:none;border:0;cursor:pointer;padding:0}
+.ddb:hover,.dd.open .ddb{color:var(--accent)}
+.ddm{display:none;position:absolute;right:0;top:100%;background:var(--surface);border:1px solid var(--line);min-width:260px;padding:8px 0;box-shadow:0 10px 28px rgba(40,30,20,.10)}
+.dd.open .ddm{display:block}
+@media (hover:hover){.dd:hover .ddm{display:block}}
+.ddm a{display:block;margin:0;padding:11px 22px;white-space:nowrap}
+.hero.small{padding:84px 0 76px}.hero.small h1{font-size:clamp(2.2rem,7vw,3.6rem)}.hero.small p{margin-bottom:0}
+.lead{max-width:680px}
+.btns{margin-top:18px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 48px}
+.two h3{font-size:1.5rem;margin:6px 0 10px}
+.list{list-style:none;margin:0 0 20px;padding:0}
+.list li{border-top:1px solid var(--line);padding:14px 0}
+.list b{font-weight:500;display:block}
+.list span{color:var(--muted);font-size:.95rem}
+a.tl{color:var(--accent)}
+.note{color:var(--muted);font-size:.9rem;margin-top:14px}
+.alt-bg{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+@media (max-width:720px){nav{height:auto;padding:10px 0;flex-wrap:wrap;row-gap:4px;font-size:11px;letter-spacing:.1em}nav a{margin-left:14px}.dd{height:44px;margin-left:14px}.ddm{min-width:230px}}
+.lg{max-width:760px}
+.lg h3{font-size:1.35rem;margin:28px 0 6px}
+.lg p{margin:0 0 12px}
+.fill{background:rgba(240,190,60,.35);padding:0 3px;border-radius:2px}
+footer a{margin:0 4px;line-height:2.4}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px 56px}
+#cf label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+#cf input,#cf textarea{display:block;width:100%;margin-top:6px;padding:10px 0;font:300 17px var(--sans);color:var(--text);background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;outline:0;letter-spacing:0;text-transform:none}
+#cf input:focus,#cf textarea:focus{border-bottom-color:var(--accent)}
+#cf textarea{resize:vertical}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
+nav a.brand{margin-left:0;color:var(--text)}nav a.brand:hover{color:var(--accent)}
+.cal{max-width:720px;margin:24px auto 0;text-align:left}
+.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.cal-title{font:400 12px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.cal-head button{background:none;border:1px solid var(--line);color:var(--text);width:40px;height:40px;border-radius:2px;font-size:20px;cursor:pointer;line-height:1}
+.cal-head button:disabled{opacity:.3;cursor:default}
+.cal-months{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px}
+.cal-m h3{font-size:1.3rem;margin:0 0 8px;text-align:center}
+.cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.cal-g .wd{font:12px var(--sans);letter-spacing:.06em;color:var(--muted);text-align:center;padding:4px 0}
+.cal-g button{font:300 15px var(--sans);aspect-ratio:1;border:0;border-radius:2px;background:transparent;color:var(--text);cursor:pointer;padding:0}
+.cal-g button.past{color:var(--muted);opacity:.4;cursor:default}
+.cal-g button.busy{background:var(--line);color:var(--muted);text-decoration:line-through;cursor:not-allowed}
+.cal-g button.mid{background:rgba(47,107,159,.22)}
+.cal-g button.sel{background:var(--accent);color:var(--accent-text)}
+.cal-legend{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;font:12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:14px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px;border:1px solid var(--line)}
+.sw.busy{background:var(--line)}.sw.sel{background:var(--accent);border-color:var(--accent)}
+.cal.cal-off .cal-head,.cal.cal-off .cal-months,.cal.cal-off .cal-legend{display:none}
+footer{padding:40px 0;color:var(--muted);font-size:12px;letter-spacing:.16em;text-transform:uppercase;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#home"><b>Chalet Beaufort</b></a><span class="links"><a href="#about">The chalet</a><a href="#gallery">Photos</a><a href="#book">Availability</a><span class="dd"><button class="ddb" type="button" aria-haspopup="true" aria-expanded="false">Resort Information <span aria-hidden="true">▾</span></button><span class="ddm" role="menu"><a href="#village-map" role="menuitem">Village Map</a><a href="#ski-passes" role="menuitem">Ski Passes / Hire / Lessons</a><a href="#restaurants-bars" role="menuitem">Restaurants &amp; Bars</a><a href="#further-information" role="menuitem">Further Information</a><a href="#resort-gallery" role="menuitem">Resort Gallery</a></span></span></span></nav></div></header>
+
+<main id="home">
+<div class="hero"><div class="wrap">
+<h1>Chalet Beaufort</h1>
+<p>A mountain-view chalet with a hot tub in the heart of Saint-Martin-de-Belleville, French Alps.</p>
+<a class="btn" href="#book">Check availability</a>
+<a class="btn alt" href="#about">Explore the chalet</a>
+</div></div>
+
+<section id="about"><div class="wrap">
+<h2>Your home in the Alps</h2>
+<ul class="facts">
+<li><strong>9</strong>guests</li><li><strong>4</strong>bedrooms</li><li><strong>6</strong>bathrooms</li>
+</ul>
+<p>Chalet Beaufort sits in Saint-Martin-de-Belleville, a village at the gateway to the Three Valleys that has kept its traditional Savoyard character. The Three Valleys is the world’s largest ski resort, offering 600 km of ski slopes. Gather by the fireplace in the living room, step onto the balcony for mountain views, then unwind in the hot tub after a day on the slopes.</p>
+<div class="grid" style="margin-top:24px">
+<div class="card"><h3>Hot tub</h3><p>Soak in the open-air bath with the mountains around you.</p></div>
+<div class="card"><h3>Fireplace</h3><p>A cosy living room made for long evenings together.</p></div>
+<div class="card"><h3>Stunning Views</h3><p>Look out over the Belleville valley.</p></div>
+<div class="card"><h3>Ski storage</h3><p>Space for skis and boots, with ski hire close by in the village or private fitting in the chalet upon request.</p></div>
+<div class="card"><h3>Free parking</h3><p>Private parking is included.</p></div>
+<div class="card"><h3>Free Wi-Fi</h3><p>Stay connected, whatever the weather.</p></div>
+</div>
+<p style="color:var(--muted);font-size:.95rem;margin-top:20px">Non-smoking · Check-in from 16:00 · Hosts speak English and French</p>
+</div></section>
+
+<section id="gallery" style="padding-top:0"><div class="wrap">
+<h2>Photos</h2>
+<div class="gal">
+<figure><img src="images/photo-01.jpg" alt="The chalets at Les Chapelles in the snow" loading="lazy"><figcaption>The chalets at Les Chapelles in the snow</figcaption></figure>
+<figure><img src="images/photo-02.jpg" alt="Main Entrance" loading="lazy"><figcaption>Main Entrance</figcaption></figure>
+<figure><img src="images/photo-03.jpg" alt="Main living room" loading="lazy"><figcaption>Main living room</figcaption></figure>
+<figure><img src="images/photo-04.jpg" alt="Living Room" loading="lazy"><figcaption>Living Room</figcaption></figure>
+<figure><img src="images/photo-05.jpg" alt="TV snug" loading="lazy"><figcaption>TV snug</figcaption></figure>
+<figure><img src="images/photo-06.jpg" alt="TV Snug" loading="lazy"><figcaption>TV Snug</figcaption></figure>
+<figure><img src="images/photo-07.jpg" alt="Stone fireplace" loading="lazy"><figcaption>Stone fireplace</figcaption></figure>
+<figure><img src="images/photo-08.jpg" alt="Mountain views from the living room" loading="lazy"><figcaption>Mountain views from the living room</figcaption></figure>
+<figure><img src="images/photo-09.jpg" alt="Dining area" loading="lazy"><figcaption>Dining area</figcaption></figure>
+<figure><img src="images/photo-10.jpg" alt="Open-plan kitchen and dining" loading="lazy"><figcaption>Open-plan kitchen and dining</figcaption></figure>
+<figure><img src="images/photo-11.jpg" alt="Open Plan Aspect" loading="lazy"><figcaption>Open Plan Aspect</figcaption></figure>
+<figure><img src="images/photo-12.jpg" alt="Hot tub with mountain views" loading="lazy"><figcaption>Hot tub with mountain views</figcaption></figure>
+<figure><img src="images/photo-13.jpg" alt="Hot tub at night" loading="lazy"><figcaption>Hot tub at night</figcaption></figure>
+<figure><img src="images/photo-14.jpg" alt="Master bedroom suite" loading="lazy"><figcaption>Master bedroom suite</figcaption></figure>
+<figure><img src="images/photo-15.jpg" alt="Master bedroom bed" loading="lazy"><figcaption>Master bedroom bed</figcaption></figure>
+<figure><img src="images/photo-16.jpg" alt="Master bedroom bath" loading="lazy"><figcaption>Master bedroom bath</figcaption></figure>
+<figure><img src="images/photo-17.jpg" alt="Master ensuite shower" loading="lazy"><figcaption>Master ensuite shower</figcaption></figure>
+<figure><img src="images/photo-18.jpg" alt="Attic double bedroom" loading="lazy"><figcaption>Attic double bedroom</figcaption></figure>
+<figure><img src="images/photo-19.jpg" alt="Attic Double Bed" loading="lazy"><figcaption>Attic Double Bed</figcaption></figure>
+<figure><img src="images/photo-20.jpg" alt="Attic ensuite bathroom" loading="lazy"><figcaption>Attic ensuite bathroom</figcaption></figure>
+<figure><img src="images/photo-21.jpg" alt="Attic single bedroom" loading="lazy"><figcaption>Attic single bedroom</figcaption></figure>
+<figure><img src="images/photo-22.jpg" alt="Twin bedroom" loading="lazy"><figcaption>Twin bedroom</figcaption></figure>
+<figure><img src="images/photo-23.jpg" alt="Twin Room Mezzanine with PlayStation" loading="lazy"><figcaption>Twin Room Mezzanine with PlayStation</figcaption></figure>
+<figure><img src="images/photo-24.jpg" alt="Double bedroom" loading="lazy"><figcaption>Double bedroom</figcaption></figure>
+<figure><img src="images/photo-25.jpg" alt="Ski room" loading="lazy"><figcaption>Ski room</figcaption></figure>
+<figure><img src="images/photo-26.jpg" alt="Boot Room" loading="lazy"><figcaption>Boot Room</figcaption></figure>
+<figure><img src="images/photo-27.jpg" alt="Private outdoor parking" loading="lazy"><figcaption>Private outdoor parking</figcaption></figure>
+<figure><img src="images/photo-28.jpg" alt="Entrance to Les Chapelles" loading="lazy"><figcaption>Entrance to Les Chapelles</figcaption></figure>
+</div>
+</div></section>
+
+<section id="book" class="book"><div class="wrap">
+<h2>Availability &amp; Enquiries</h2>
+<p>Check which dates are free, then send us an enquiry. We confirm every booking personally.</p>
+<div id="cal" class="cal" aria-live="polite">
+<div class="cal-head"><button type="button" id="cal-prev" aria-label="Previous month">‹</button><b id="cal-title" class="cal-title">Availability</b><button type="button" id="cal-next" aria-label="Next month">›</button></div>
+<div id="cal-months" class="cal-months"></div>
+<div class="cal-legend"><span><i class="sw"></i>Available</span><span><i class="sw busy"></i>Unavailable</span><span><i class="sw sel"></i>Your dates</span></div>
+<p class="note" id="cal-note" style="text-align:center">Loading availability…</p>
+</div>
+<p><a class="btn" href="#contact">Send an enquiry</a></p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Get in Touch</h2>
+<div class="cgrid">
+<div>
+<p>Questions, special requests or dates in mind? Send us a message and we’ll reply as soon as we can.</p>
+<p><b>Chalet Beaufort</b><br>Les Chapelles<br>Saint-Martin-de-Belleville<br>73440 Les Belleville, France</p>
+<p>Philippa / Dean Winders<br><a class="tl" href="tel:+33671648720">+33 (0) 6 71 64 87 20</a> / <a class="tl" href="tel:+33670898175">+33 (0) 6 70 89 81 75</a><br><a class="tl" href="mailto:stayat.chaletbeaufort@gmail.com">stayat.chaletbeaufort@gmail.com</a></p>
+<p class="note">The Three Valleys, including Les Menuires and Val Thorens, are within easy reach of the village.</p>
+</div>
+<form id="cf" novalidate>
+<p style="display:none"><label>Leave this empty: <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+<div class="frow"><label>First name<input name="first_name" autocomplete="given-name" required></label><label>Last name<input name="last_name" autocomplete="family-name"></label></div>
+<label>Email<input name="email" type="email" autocomplete="email" required></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+<div class="frow"><label>Arrival<input name="arrival" type="date"></label><label>Departure<input name="departure" type="date"></label></div>
+<label>Guests<input name="guests" type="number" min="1" max="9"></label>
+<label>Message<textarea name="message" rows="5" required></textarea></label>
+<button class="btn" type="submit" style="border:0;cursor:pointer;margin:6px 0 0">Send</button>
+<p class="note" id="cf-note" role="status"></p>
+</form>
+</div>
+</div></section>
+
+</main>
+<main id="resort" hidden>
+<div class="hero small"><div class="wrap"><h1>Resort Information</h1><p>Saint-Martin-de-Belleville and the Three Valleys</p></div></div>
+
+<section id="village-map"><div class="wrap">
+<h2>Village Map</h2>
+<p class="lead">Saint-Martin-de-Belleville is a traditional Savoyard village at around 1,450 m, with a compact centre of wooden chalets, bakeries, shops, restaurants and bars. It is also your gateway to the Three Valleys, reached by gondola and chairlift.</p>
+<div class="grid" style="margin-top:22px">
+<div class="card"><h3>The village centre</h3><p>Shops, bakeries, restaurants and bars are all close together.</p></div>
+<div class="card"><h3>The gondola</h3><p>Your link from the village into the wider Three Valleys ski area.</p></div>
+<div class="card"><h3>Chalet Beaufort</h3><p>Set in Les Chapelles, in the village. Ask us for directions and the best way to walk to the lifts.</p></div>
+</div>
+<div class="btns">
+<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Saint-Martin-de-Belleville+France" target="_blank" rel="noopener">Open in Google Maps</a>
+<a class="btn alt" style="color:var(--accent)" href="https://st-martin-belleville.com/en" target="_blank" rel="noopener">Village &amp; piste maps</a>
+</div>
+</div></section>
+
+<section id="ski-passes" class="alt-bg"><div class="wrap">
+<h2>Ski Passes / Hire / Lessons</h2>
+<div class="grid">
+<div class="card"><h3>Ski passes</h3><p>Buy your pass at the ski pass office in the village, or arrange it online before you travel. Check the current options and prices with the resort.</p><p style="margin-top:8px"><a class="tl" href="https://st-martin-belleville.com/en/ski-passes" target="_blank" rel="noopener">Ski pass information</a></p></div>
+<div class="card"><h3>Ski hire</h3><p>Several rental shops in the village cover skis, boots, snowboards and helmets. Private fitting at the chalet is available on request.</p></div>
+<div class="card"><h3>Ski lessons</h3><p>Group lessons are run by the local ski schools, and private instructors are available for beginners through to off-piste. Book early in school holidays.</p><p style="margin-top:8px"><a class="tl" href="https://www.esf-lesmenuires.fr/saint-martin-de-belleville/" target="_blank" rel="noopener">ESF</a> · <a class="tl" href="https://www.skinewgen.com/fr/ecole-de-ski-st-martin-de-belleville/" target="_blank" rel="noopener">New Generation</a></p></div>
+</div>
+</div></section>
+
+<section id="restaurants-bars"><div class="wrap">
+<h2>Restaurants &amp; Bars</h2>
+<p class="lead">From mountain lunches on sunny terraces to relaxed après-ski, the village has something for every taste and budget. Book ahead in high season.</p>
+<div class="two" style="margin-top:22px">
+<div><h3>Restaurants</h3><ul class="list">
+<li><b>Le Barillon</b><span>Relaxed, good-value dining just outside the centre.</span></li>
+<li><b>Lodji (AuTore)</b><span>At the foot of the gondola, with a varied menu and a smart setting.</span></li>
+<li><b>Le Montagnard</b><span>Known for sunny terrace lunches with views over the slopes.</span></li>
+</ul><a class="tl" href="https://st-martin-belleville.com/en/restaurants" target="_blank" rel="noopener">Full list of restaurants</a></div>
+<div><h3>Bars &amp; après-ski</h3><ul class="list">
+<li><b>Pourquoi Pas</b><span>Village-centre bar with live music on several evenings.</span></li>
+<li><b>Art’B</b><span>Beside the drag lift, with an indoor bar and a sunny terrace upstairs.</span></li>
+<li><b>Lodji (AuTore)</b><span>A big sun terrace, often with live music or a DJ.</span></li>
+</ul><a class="tl" href="https://st-martin-belleville.com/en/bars-in-winter" target="_blank" rel="noopener">Full list of bars</a></div>
+</div>
+<p class="note">Opening hours and menus change by season, so please check before you go.</p>
+</div></section>
+
+<section id="further-information" class="alt-bg"><div class="wrap">
+<h2>Further Information</h2>
+<div class="grid">
+<div class="card"><h3>The Three Valleys</h3><p>The world’s largest linked ski area, with around 600 km of pistes connecting Courchevel, Méribel, Les Menuires and Val Thorens.</p></div>
+<div class="card"><h3>Beyond skiing</h3><p>Snowshoe walks, winter hikes and scenic rides on the lifts as a pedestrian. <a class="tl" href="https://st-martin-belleville.com/en/winter-activities" target="_blank" rel="noopener">Winter activities</a></p></div>
+<div class="card"><h3>Ski lockers</h3><p>Lockers are available in the village centre. <a class="tl" href="https://st-martin-belleville.com/en/ski-lockers" target="_blank" rel="noopener">Find out more</a></p></div>
+<div class="card"><h3>Shuttle bus</h3><p>Local buses link the village with nearby resorts. <a class="tl" href="https://st-martin-belleville.com/en/shuttle-bus" target="_blank" rel="noopener">Timetables</a></p></div>
+<div class="card"><h3>Tourist office</h3><p>Maps, events and up-to-date resort news. <a class="tl" href="https://st-martin-belleville.com/en" target="_blank" rel="noopener">st-martin-belleville.com</a></p></div>
+<div class="card"><h3>Emergencies</h3><p>Dial 112 from any phone in France. Contact us any time about the chalet: <a class="tl" href="mailto:stayat.chaletbeaufort@gmail.com">email</a>.</p></div>
+</div>
+</div></section>
+
+<section id="resort-gallery"><div class="wrap">
+<h2>Resort Gallery</h2>
+<div class="gal" id="resort-gal"></div>
+<p class="note">More photos of the village and the slopes coming soon.</p>
+</div></section>
+</main>
+<main id="legal" hidden>
+<div class="hero small"><div class="wrap"><h1>Legal</h1><p>Terms, privacy and legal notice</p></div></div>
+
+<section id="terms"><div class="wrap lg">
+<p><a class="tl" href="#about">← Back to Chalet Beaufort</a></p>
+<h2>Terms &amp; Conditions</h2>
+<p class="note">Last updated December 2026. Highlighted text <span class="fill">[like this]</span> is for the owner to complete or confirm before the site goes live.</p>
+
+<h3>1. Who we are</h3>
+<p>Chalet Beaufort is let by Indivision Winders (Philippa and Dean Winders), SIRET 905 290 219 00013, Chalet 5, Les Chapelles, Saint-Martin-de-Belleville, 73440, France (“we”, “us”). “You” means the lead booker and everyone in your party. We let the chalet as furnished holiday accommodation only. We do not sell travel packages, flights or activities.</p>
+
+<h3>2. Making a booking</h3>
+<p>By booking, the lead booker confirms they are over 18, have read these terms, and agree to them for the whole party. A booking is confirmed when we have received your deposit and sent you a written confirmation. Please check the confirmation carefully and tell us straight away about any mistake.</p>
+
+<h3>3. Prices and payment</h3>
+<p>Prices are in euros and are shown when you book. A deposit of 25% is due when you book and the balance is due 70 days before arrival. If your arrival is sooner than that, the full amount is due when you book. If we do not receive the balance on time, we may treat the booking as cancelled and keep the deposit. The local tourist tax (taxe de séjour) is included in the price. We aim for accurate prices and descriptions, but we may correct an obvious error before a booking is confirmed.</p>
+
+<h3>4. Security deposit</h3>
+<p>We ask for a refundable security deposit of €200. We return it within 14 days after you leave, less the cost of any damage, missing items or extra cleaning.</p>
+
+<h3>5. Arrival and departure</h3>
+<p>Check-in is from 16:00 and check-out is by 10:00. Earlier arrival or later departure is only possible when the chalet is free, and we will confirm if we can offer it.</p>
+
+<h3>6. Staying at the chalet</h3>
+<p>The chalet sleeps up to 9 guests, and you must not exceed this number. It is a non-smoking property. Pets are not allowed. Parties and events are not allowed. Please respect the neighbours and the quiet of the village. Please follow our hot tub and fireplace instructions, supervise children near the hot tub at all times, and report any breakage or fault to us promptly. If anyone’s behaviour causes danger, serious disturbance or damage, we may end the booking immediately, without refund, and you must leave the property.</p>
+
+<h3>7. Changes and cancellation by you</h3>
+<p>To change or cancel a booking, the lead booker must email us at <a class="tl" href="mailto:stayat.chaletbeaufort@gmail.com">stayat.chaletbeaufort@gmail.com</a>. A change or cancellation counts from the day we receive your email. We will try to accommodate reasonable change requests but cannot promise to. If you cancel, you will pay the following share of the total booking price:</p>
+<ul class="list"><li><b>70 days or more before arrival</b><span>25% of the total price (we keep your deposit)</span></li>
+<li><b>Less than 70 days before arrival, or no-show</b><span>100% of the total price</span></li></ul>
+<p>We strongly recommend travel insurance that covers cancellation, medical costs and winter sports.</p>
+
+<h3>8. Changes and cancellation by us</h3>
+<p>If we have to cancel or make a significant change, we will tell you as soon as possible. If we cannot provide the chalet, you will receive a full refund of what you paid. We cannot cover other costs, such as travel.</p>
+
+<h3>9. Damage and liability</h3>
+<p>You are responsible for loss or damage caused by your party during your stay, beyond normal wear and tear. Skiing, snowsports, walking and other mountain activities are at your own risk and are not part of our service. This includes any fines issued by the authorities because of your party’s behaviour, such as for noise. If you ski or ride with a guide or instructor, or choose a particular area or piste, you do so at your own risk and we are not liable for injuries that result. Nothing in these terms limits liability that the law does not allow us to limit, including for death or personal injury caused by our negligence, and nothing affects your legal rights as a consumer.</p>
+
+<h3>10. Events beyond our control</h3>
+<p>Neither of us is responsible for failing to meet the contract where this is caused by events outside reasonable control, such as severe weather, road closures, natural disaster, epidemic, or government restrictions. We will work with you in good faith to find a fair solution.</p>
+
+<h3>11. Problems and complaints</h3>
+<p>If anything is not right, please tell us during your stay so we can fix it quickly. If it is not resolved, write to us within 28 days of leaving. If we cannot agree, you may use the consumer mediator, Jade Thomas (+33 6 46 86 72 92).</p>
+
+<h3>12. Law</h3>
+<p>These terms are governed by French law. Disputes go to the competent French courts, without limiting any rights you have as a consumer in your own country.</p>
+</div></section>
+
+<section id="privacy" class="alt-bg"><div class="wrap lg">
+<h2>Privacy Policy</h2>
+<p class="note">Last updated December 2026.</p>
+<p>This policy explains how Indivision Winders (“we”) handle personal information when you visit this website, make an enquiry or book Chalet Beaufort. We are responsible for your data.</p>
+
+<h3>What we collect</h3>
+<p>Your name, email address, phone number and postal address, the names and ages of your party where needed, and your booking details. This website does not take payments, and we do not store card details on it. Like most websites, our hosting may log technical data such as your IP address and browser type for security.</p>
+
+<h3>Why we use it</h3>
+<p>To answer enquiries, manage your booking and payment, send you arrival information, keep the accounting and tax records that the law requires, and declare tourist tax. We rely on the contract with you, our legal obligations, and where relevant your consent, for example for any marketing emails. You can withdraw consent at any time.</p>
+
+<h3>Who we share it with</h3>
+<p>Only with service providers who help us run the website and handle enquiries: our website host, the form service that delivers your enquiry to us by email, and our email provider. Some of these providers are based outside the EU. We share data with authorities only where the law requires it. We do not sell your data.</p>
+
+<h3>How long we keep it</h3>
+<p>We keep booking records for 12 months. Accounting and tax records are kept for as long as the law requires, and enquiries that did not become bookings for no longer than 3 months. After that we delete or anonymise the data.</p>
+
+<h3>Cookies</h3>
+<p>This site does not use advertising or tracking cookies.</p>
+
+<h3>Your rights</h3>
+<p>You can ask to see, correct, delete, restrict or receive a copy of your data, and object to its use. Email us at <a class="tl" href="mailto:stayat.chaletbeaufort@gmail.com">stayat.chaletbeaufort@gmail.com</a>. You also have the right to complain to the French data protection authority, the CNIL (<a class="tl" href="https://www.cnil.fr" target="_blank" rel="noopener">cnil.fr</a>), or your local authority.</p>
+
+<h3>Changes</h3>
+<p>We may update this policy and will change the date above when we do.</p>
+</div></section>
+
+<section id="legal-notice"><div class="wrap lg">
+<h2>Legal Notice</h2>
+<h3>Publisher</h3>
+<p>Indivision Winders<br>Chalet 5, Les Chapelles<br>Saint-Martin-de-Belleville, 73440, France<br>SIRET: 905 290 219 00013<br>Email: <a class="tl" href="mailto:stayat.chaletbeaufort@gmail.com">stayat.chaletbeaufort@gmail.com</a><br>Phone: +33 (0) 6 71 64 87 20 / +33 (0) 6 70 89 81 75<br>Director of publication: Philippa Winders and Dean Winders</p>
+<h3>Hosting</h3>
+<p><span class="fill">[hosting company and address, for example Netlify]</span></p>
+<h3>Intellectual property</h3>
+<p>The photos, texts and design on this site belong to the owner of Chalet Beaufort unless stated otherwise. Please do not copy or reuse them without permission.</p>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Chalet Beaufort · Saint-Martin-de-Belleville, France<br><a href="#terms" style="color:inherit">Terms &amp; Conditions</a> · <a href="#privacy" style="color:inherit">Privacy Policy</a> · <a href="#legal-notice" style="color:inherit">Legal Notice</a> · <a href="#contact" style="color:inherit">Contact</a></div></footer>
+<div id="lb"><img alt=""></div>
+<script>
+(function(){
+var imgs=document.querySelectorAll("#home .gal img"),lb=document.getElementById("lb"),li=lb.querySelector("img");
+if(imgs[0]){var hero=document.querySelector(".hero");hero.style.backgroundImage="linear-gradient(rgba(40,45,60,.30),rgba(50,35,28,.55)),url("+imgs[0].src+")";hero.classList.add("has-img");}
+var want=["The chalets at Les Chapelles in the snow","Mountain views from the living room","Hot tub with mountain views","Entrance to Les Chapelles"],rg=document.getElementById("resort-gal");
+want.forEach(function(a){var m=document.querySelector('#home .gal img[alt="'+a+'"]');if(m){var f=m.closest("figure").cloneNode(true);f.querySelector("figcaption").textContent=a==="Entrance to Les Chapelles"?"Les Chapelles, Saint-Martin-de-Belleville":a;rg.appendChild(f);}});
+document.addEventListener("click",function(e){var t=e.target;if(t.tagName==="IMG"&&t.closest(".gal")){li.src=t.src;li.alt=t.alt;lb.classList.add("on");}else if(lb.contains(t)){lb.classList.remove("on");}
+var dd=document.querySelector(".dd"),b=t.closest(".ddb");if(b){var o=dd.classList.toggle("open");b.setAttribute("aria-expanded",o);}else if(!t.closest(".ddm")){dd.classList.remove("open");document.querySelector(".ddb").setAttribute("aria-expanded","false");}else{dd.classList.remove("open");}});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){lb.classList.remove("on");document.querySelector(".dd").classList.remove("open");}});
+var home=document.getElementById("home"),resort=document.getElementById("resort"),legal=document.getElementById("legal"),ids=["resort","village-map","ski-passes","restaurants-bars","further-information","resort-gallery"],lids=["terms","privacy","legal-notice"];
+function route(){var id=location.hash.slice(1),r=ids.indexOf(id)>-1,l=lids.indexOf(id)>-1,el=id?document.getElementById(id):null;
+home.hidden=r||l;resort.hidden=!r;legal.hidden=!l;
+document.title=r?"Resort Information · Chalet Beaufort":l?"Legal · Chalet Beaufort":"Chalet Beaufort · Saint-Martin-de-Belleville";
+if(el&&id!=="resort"){el.scrollIntoView()}else{window.scrollTo(0,0)}}
+window.addEventListener("hashchange",route);route();
+})();
+</script>
+<script>
+(function(){var RELAY=true,f=document.getElementById("cf"),n=document.getElementById("cf-note"),to="stayat.chaletbeaufort@gmail.com";
+f.addEventListener("submit",function(e){e.preventDefault();var g=function(k){return f.elements[k].value.trim()};
+if(!g("first_name")||!g("email")||!g("message")||g("email").indexOf("@")<1){n.textContent="Please add your first name, a valid email and a message.";return}
+function viaEmail(){var body="Name: "+g("first_name")+" "+g("last_name")+"\nEmail: "+g("email")+"\nPhone: "+g("phone")+"\nArrival: "+g("arrival")+"\nDeparture: "+g("departure")+"\nGuests: "+g("guests")+"\n\n"+g("message");
+n.textContent="Opening your email app… if nothing opens, please email us directly at "+to+".";
+window.location.href="mailto:"+to+"?subject="+encodeURIComponent("Enquiry from the Chalet Beaufort website")+"&body="+encodeURIComponent(body);}
+if(!RELAY||g("_honey")){if(g("_honey"))return;viaEmail();return}
+n.textContent="Sending…";
+var data={name:(g("first_name")+" "+g("last_name")).trim(),email:g("email"),phone:g("phone"),arrival:g("arrival"),departure:g("departure"),guests:g("guests"),message:g("message"),_subject:"Enquiry from the Chalet Beaufort website",_template:"table"};
+fetch("https://formsubmit.co/ajax/"+to,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)}).then(function(r){return r.json()}).then(function(j){if(String(j.success)!=="true")throw 0;f.reset();n.textContent="Thank you. Your enquiry has been sent and we will be in touch soon."}).catch(viaEmail);});})();
+</script>
+<script>
+(function(){var el=document.getElementById("cal");if(!el)return;
+var box=document.getElementById("cal-months"),title=document.getElementById("cal-title"),note=document.getElementById("cal-note"),form=document.getElementById("cf"),prev=document.getElementById("cal-prev"),next=document.getElementById("cal-next");
+var MN=["January","February","March","April","May","June","July","August","September","October","November","December"],busy={},loaded=false,off=0,A=null,D=null,now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate()),base=new Date(now.getFullYear(),now.getMonth(),1);
+function k(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
+function p(s){var a=s.split("-");return new Date(+a[0],+a[1]-1,+a[2])}
+function add(d,n){return new Date(d.getFullYear(),d.getMonth(),d.getDate()+n)}
+function fmt(d){return d.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",year:"numeric"})}
+function free(a,b){for(var d=a;d<b;d=add(d,1)){if(busy[k(d)])return false}return true}
+function draw(){box.innerHTML="";var cols=window.innerWidth>640?2:1;
+title.textContent=MN[new Date(base.getFullYear(),base.getMonth()+off,1).getMonth()]+" "+new Date(base.getFullYear(),base.getMonth()+off,1).getFullYear();
+for(var i=0;i<cols;i++){var ms=new Date(base.getFullYear(),base.getMonth()+off+i,1),dim=new Date(ms.getFullYear(),ms.getMonth()+1,0).getDate(),lead=(ms.getDay()+6)%7,m=document.createElement("div");m.className="cal-m";
+var h='<h3>'+MN[ms.getMonth()]+' '+ms.getFullYear()+'</h3><div class="cal-g">'+["Mo","Tu","We","Th","Fr","Sa","Su"].map(function(w){return '<span class="wd">'+w+'</span>'}).join("");
+for(var b=0;b<lead;b++)h+="<span></span>";
+for(var n=1;n<=dim;n++){var d=new Date(ms.getFullYear(),ms.getMonth(),n),c="";
+if(d<today)c="past";else if(busy[k(d)])c="busy";
+if(A&&k(d)===k(A)||D&&k(d)===k(D))c="sel";else if(A&&D&&d>A&&d<D)c="mid";
+h+='<button type="button" data-d="'+k(d)+'" class="'+c+'" aria-label="'+fmt(d)+(c==="busy"?", unavailable":"")+'">'+n+'</button>'}
+m.innerHTML=h+"</div>";box.appendChild(m)}
+prev.disabled=off<=0;next.disabled=off>=16}
+function fill(){if(!form)return;if(form.elements.arrival)form.elements.arrival.value=A?k(A):"";if(form.elements.departure)form.elements.departure.value=D?k(D):""}
+box.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var d=p(t.getAttribute("data-d"));
+if(d<today)return;
+if(!A||D){if(busy[k(d)]){note.textContent="That night is already taken. Please choose another arrival date.";return}A=d;D=null;note.textContent="Arrival: "+fmt(A)+". Now choose your departure date."}
+else{if(d<=A){if(busy[k(d)])return;A=d;note.textContent="Arrival: "+fmt(A)+". Now choose your departure date."}
+else if(!free(A,d)){note.textContent="Those dates include a night that is already taken. Please choose different dates.";A=null;D=null}
+else{D=d;var nights=Math.round((D-A)/864e5);note.innerHTML=fmt(A)+" to "+fmt(D)+" ("+nights+" night"+(nights>1?"s":"")+"). <a href=\"#contact\" style=\"color:var(--accent)\">Send us an enquiry</a> for these dates."}}
+fill();draw()});
+prev.addEventListener("click",function(){if(off>0){off--;draw()}});next.addEventListener("click",function(){if(off<16){off++;draw()}});
+window.addEventListener("resize",function(){if(loaded)draw()});
+fetch("availability.json?t="+Math.floor(Date.now()/300000)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(!j.updated||Date.now()-new Date(j.updated).getTime()>3*864e5)throw 0;(j.booked||[]).forEach(function(r){for(var d=p(r[0]),e=p(r[1]);d<e;d=add(d,1))busy[k(d)]=1});loaded=true;note.textContent="Choose your arrival and departure dates. Availability is indicative and confirmed when we reply to your enquiry.";draw()}).catch(function(){el.classList.add("cal-off");note.textContent="Live availability can’t be shown just now. Please send us your dates and we’ll confirm."});
+})();
+</script>
+</body>
+</html>
