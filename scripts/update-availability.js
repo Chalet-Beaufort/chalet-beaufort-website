@@ -1,5 +1,5 @@
-// Reads the Booking.com calendar (iCal) link and writes availability.json.
-// The link comes from the secret BOOKING_ICAL_URL, never from this file.
+// Reads your Booking.com and Airbnb calendar (iCal) links and writes availability.json.
+// The links come from the secrets BOOKING_ICAL_URL and AIRBNB_ICAL_URL, never from this file.
 const fs = require("fs");
 
 function ymd(s) { return s.slice(0, 4) + "-" + s.slice(4, 6) + "-" + s.slice(6, 8); }
@@ -20,7 +20,6 @@ function parseIcs(text) {
     const end = e ? ymd(e[1]) : addDay(start);
     if (end > start) booked.push([start, end]);
   }
-  booked.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
   return booked;
 }
 
@@ -28,12 +27,22 @@ module.exports = { parseIcs };
 
 if (require.main === module) {
   (async () => {
-    const url = process.env.BOOKING_ICAL_URL;
-    if (!url) { console.error("BOOKING_ICAL_URL is not set"); process.exit(1); }
-    const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (compatible; ChaletBeaufortAvailability/1.0)" } });
-    if (!res.ok) { console.error("Calendar feed returned " + res.status); process.exit(1); }
-    const booked = parseIcs(await res.text());
+    const feeds = [
+      ["Booking.com", process.env.BOOKING_ICAL_URL],
+      ["Airbnb", process.env.AIRBNB_ICAL_URL],
+    ].filter(([, url]) => url);
+    if (!feeds.length) { console.error("No calendar link is set"); process.exit(1); }
+    let booked = [];
+    for (const [name, url] of feeds) {
+      const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (compatible; ChaletBeaufortAvailability/1.0)" } });
+      // If any calendar can't be read, stop, so the site never shows half the picture.
+      if (!res.ok) { console.error(name + " calendar returned " + res.status); process.exit(1); }
+      const ranges = parseIcs(await res.text());
+      console.log(name + ": " + ranges.length + " booked or blocked ranges");
+      booked = booked.concat(ranges);
+    }
+    booked.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1] < b[1] ? -1 : 0));
     fs.writeFileSync("availability.json", JSON.stringify({ booked, updated: new Date().toISOString() }) + "\n");
-    console.log("Wrote " + booked.length + " booked ranges");
+    console.log("Wrote " + booked.length + " ranges in total");
   })().catch((e) => { console.error(e); process.exit(1); });
 }
