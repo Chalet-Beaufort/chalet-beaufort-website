@@ -19,6 +19,7 @@ jobs:
       - name: Read the Booking.com calendar
         env:
           BOOKING_ICAL_URL: ${{ secrets.BOOKING_ICAL_URL }}
+          AIRBNB_ICAL_URL: ${{ secrets.AIRBNB_ICAL_URL }}
         run: node scripts/update-availability.js
       - name: Save the result
         run: |
