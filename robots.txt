@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /availability.json
+
+Sitemap: https://stayat-chaletbeaufort.com/sitemap.xml
