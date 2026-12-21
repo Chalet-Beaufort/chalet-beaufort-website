@@ -62,8 +62,17 @@ h2::after{content:"";display:block;width:44px;height:1px;background:var(--warm);
 .gal img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 40%;border-radius:2px;display:block;background:var(--line)}
 .gal figcaption{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:8px}
 .hero.has-img{background-size:cover;background-position:center}
-#lb{position:fixed;inset:0;background:rgba(20,13,9,.93);display:none;align-items:center;justify-content:center;z-index:20;padding:16px;cursor:zoom-out}
-#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:2px}
+#lb{position:fixed;inset:0;background:rgba(20,13,9,.94);display:none;align-items:center;justify-content:center;z-index:20;padding:56px 72px}
+#lb.on{display:flex}
+#lb figure{margin:0;display:flex;flex-direction:column;align-items:center;max-width:100%;max-height:100%}
+#lb img{max-width:100%;max-height:calc(100vh - 150px);border-radius:2px;display:block}
+#lb figcaption{color:#e9e1d8;font:13px var(--sans);letter-spacing:.14em;text-transform:uppercase;margin-top:12px;text-align:center}
+.lb-x,.lb-p,.lb-n{position:absolute;background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:50%;width:46px;height:46px;font-size:28px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0 0 4px}
+.lb-x:hover,.lb-p:hover,.lb-n:hover{background:rgba(255,255,255,.3)}
+.lb-x{top:14px;right:14px;padding:0 0 2px}.lb-p{left:14px;top:50%;transform:translateY(-50%)}.lb-n{right:14px;top:50%;transform:translateY(-50%)}
+#lb-count{position:absolute;top:26px;left:22px;color:#cfc6bc;font:12px var(--sans);letter-spacing:.14em}
+@media (max-width:640px){#lb{padding:60px 8px 104px}.lb-p,.lb-n{top:auto;bottom:24px;transform:none;width:44px;height:44px}.lb-p{left:calc(50% - 60px)}.lb-n{right:calc(50% - 60px)}}
+
 .links{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end}
 .dd{position:relative;display:inline-flex;align-items:center;height:64px;margin-left:26px}
 .ddb{font:inherit;letter-spacing:inherit;text-transform:inherit;color:var(--muted);background:none;border:0;cursor:pointer;padding:0}
@@ -151,33 +160,35 @@ footer{padding:40px 0;color:var(--muted);font-size:12px;letter-spacing:.16em;tex
 <h2>Photos</h2>
 <div class="gal">
 <figure><img src="../images/photo-01.jpg" alt="Les chalets des Chapelles sous la neige" loading="lazy"><figcaption>Les chalets des Chapelles sous la neige</figcaption></figure>
-<figure><img src="../images/photo-02.jpg" alt="Entrée principale" loading="lazy"><figcaption>Entrée principale</figcaption></figure>
-<figure><img src="../images/photo-03.jpg" alt="Salon principal" loading="lazy"><figcaption>Salon principal</figcaption></figure>
-<figure><img src="../images/photo-04.jpg" alt="Salon" loading="lazy"><figcaption>Salon</figcaption></figure>
-<figure><img src="../images/photo-05.jpg" alt="Coin télé" loading="lazy"><figcaption>Coin télé</figcaption></figure>
+<figure><img src="../images/photo-02.jpg" alt="Extérieur du chalet sous la neige" loading="lazy"><figcaption>Extérieur du chalet sous la neige</figcaption></figure>
+<figure><img src="../images/photo-03.jpg" alt="Entrée principale" loading="lazy"><figcaption>Entrée principale</figcaption></figure>
+<figure><img src="../images/photo-04.jpg" alt="Salon principal" loading="lazy"><figcaption>Salon principal</figcaption></figure>
+<figure><img src="../images/photo-05.jpg" alt="Salon" loading="lazy"><figcaption>Salon</figcaption></figure>
 <figure><img src="../images/photo-06.jpg" alt="Coin télé" loading="lazy"><figcaption>Coin télé</figcaption></figure>
-<figure><img src="../images/photo-07.jpg" alt="Cheminée en pierre" loading="lazy"><figcaption>Cheminée en pierre</figcaption></figure>
-<figure><img src="../images/photo-08.jpg" alt="Vue sur la montagne depuis le salon" loading="lazy"><figcaption>Vue sur la montagne depuis le salon</figcaption></figure>
-<figure><img src="../images/photo-09.jpg" alt="Salle à manger" loading="lazy"><figcaption>Salle à manger</figcaption></figure>
-<figure><img src="../images/photo-10.jpg" alt="Cuisine ouverte et salle à manger" loading="lazy"><figcaption>Cuisine ouverte et salle à manger</figcaption></figure>
-<figure><img src="../images/photo-11.jpg" alt="Vue d’ensemble de l’espace ouvert" loading="lazy"><figcaption>Vue d’ensemble de l’espace ouvert</figcaption></figure>
-<figure><img src="../images/photo-12.jpg" alt="Jacuzzi avec vue sur la montagne" loading="lazy"><figcaption>Jacuzzi avec vue sur la montagne</figcaption></figure>
-<figure><img src="../images/photo-13.jpg" alt="Jacuzzi de nuit" loading="lazy"><figcaption>Jacuzzi de nuit</figcaption></figure>
-<figure><img src="../images/photo-14.jpg" alt="Suite parentale" loading="lazy"><figcaption>Suite parentale</figcaption></figure>
-<figure><img src="../images/photo-15.jpg" alt="Lit de la suite parentale" loading="lazy"><figcaption>Lit de la suite parentale</figcaption></figure>
-<figure><img src="../images/photo-16.jpg" alt="Baignoire de la suite parentale" loading="lazy"><figcaption>Baignoire de la suite parentale</figcaption></figure>
-<figure><img src="../images/photo-17.jpg" alt="Douche de la suite parentale" loading="lazy"><figcaption>Douche de la suite parentale</figcaption></figure>
-<figure><img src="../images/photo-18.jpg" alt="Chambre double sous les combles" loading="lazy"><figcaption>Chambre double sous les combles</figcaption></figure>
-<figure><img src="../images/photo-19.jpg" alt="Lit double sous les combles" loading="lazy"><figcaption>Lit double sous les combles</figcaption></figure>
-<figure><img src="../images/photo-20.jpg" alt="Salle de bains sous les combles" loading="lazy"><figcaption>Salle de bains sous les combles</figcaption></figure>
-<figure><img src="../images/photo-21.jpg" alt="Chambre simple sous les combles" loading="lazy"><figcaption>Chambre simple sous les combles</figcaption></figure>
-<figure><img src="../images/photo-22.jpg" alt="Chambre à lits jumeaux" loading="lazy"><figcaption>Chambre à lits jumeaux</figcaption></figure>
-<figure><img src="../images/photo-23.jpg" alt="Chambre à lits jumeaux en mezzanine, avec PlayStation" loading="lazy"><figcaption>Chambre à lits jumeaux en mezzanine, avec PlayStation</figcaption></figure>
-<figure><img src="../images/photo-24.jpg" alt="Chambre double" loading="lazy"><figcaption>Chambre double</figcaption></figure>
-<figure><img src="../images/photo-25.jpg" alt="Local à skis" loading="lazy"><figcaption>Local à skis</figcaption></figure>
-<figure><img src="../images/photo-26.jpg" alt="Local à chaussures" loading="lazy"><figcaption>Local à chaussures</figcaption></figure>
-<figure><img src="../images/photo-27.jpg" alt="Parking extérieur privé" loading="lazy"><figcaption>Parking extérieur privé</figcaption></figure>
-<figure><img src="../images/photo-28.jpg" alt="Entrée de la résidence Les Chapelles" loading="lazy"><figcaption>Entrée de la résidence Les Chapelles</figcaption></figure>
+<figure><img src="../images/photo-07.jpg" alt="Coin télé" loading="lazy"><figcaption>Coin télé</figcaption></figure>
+<figure><img src="../images/photo-08.jpg" alt="Cheminée en pierre" loading="lazy"><figcaption>Cheminée en pierre</figcaption></figure>
+<figure><img src="../images/photo-09.jpg" alt="Vue sur la montagne depuis le salon" loading="lazy"><figcaption>Vue sur la montagne depuis le salon</figcaption></figure>
+<figure><img src="../images/photo-10.jpg" alt="Vue sur les montagnes depuis la terrasse" loading="lazy"><figcaption>Vue sur les montagnes depuis la terrasse</figcaption></figure>
+<figure><img src="../images/photo-11.jpg" alt="Salle à manger" loading="lazy"><figcaption>Salle à manger</figcaption></figure>
+<figure><img src="../images/photo-12.jpg" alt="Cuisine ouverte et salle à manger" loading="lazy"><figcaption>Cuisine ouverte et salle à manger</figcaption></figure>
+<figure><img src="../images/photo-13.jpg" alt="Vue d’ensemble de l’espace ouvert" loading="lazy"><figcaption>Vue d’ensemble de l’espace ouvert</figcaption></figure>
+<figure><img src="../images/photo-14.jpg" alt="Jacuzzi avec vue sur la montagne" loading="lazy"><figcaption>Jacuzzi avec vue sur la montagne</figcaption></figure>
+<figure><img src="../images/photo-15.jpg" alt="Jacuzzi de nuit" loading="lazy"><figcaption>Jacuzzi de nuit</figcaption></figure>
+<figure><img src="../images/photo-16.jpg" alt="Suite parentale" loading="lazy"><figcaption>Suite parentale</figcaption></figure>
+<figure><img src="../images/photo-17.jpg" alt="Lit de la suite parentale" loading="lazy"><figcaption>Lit de la suite parentale</figcaption></figure>
+<figure><img src="../images/photo-18.jpg" alt="Baignoire de la suite parentale" loading="lazy"><figcaption>Baignoire de la suite parentale</figcaption></figure>
+<figure><img src="../images/photo-19.jpg" alt="Douche de la suite parentale" loading="lazy"><figcaption>Douche de la suite parentale</figcaption></figure>
+<figure><img src="../images/photo-20.jpg" alt="Chambre double sous les combles" loading="lazy"><figcaption>Chambre double sous les combles</figcaption></figure>
+<figure><img src="../images/photo-21.jpg" alt="Lit double sous les combles" loading="lazy"><figcaption>Lit double sous les combles</figcaption></figure>
+<figure><img src="../images/photo-22.jpg" alt="Salle de bains sous les combles" loading="lazy"><figcaption>Salle de bains sous les combles</figcaption></figure>
+<figure><img src="../images/photo-23.jpg" alt="Chambre simple sous les combles" loading="lazy"><figcaption>Chambre simple sous les combles</figcaption></figure>
+<figure><img src="../images/photo-24.jpg" alt="Chambre à lits jumeaux" loading="lazy"><figcaption>Chambre à lits jumeaux</figcaption></figure>
+<figure><img src="../images/photo-25.jpg" alt="Chambre à lits jumeaux en mezzanine, avec PlayStation" loading="lazy"><figcaption>Chambre à lits jumeaux en mezzanine, avec PlayStation</figcaption></figure>
+<figure><img src="../images/photo-26.jpg" alt="Chambre double" loading="lazy"><figcaption>Chambre double</figcaption></figure>
+<figure><img src="../images/photo-27.jpg" alt="Local à skis" loading="lazy"><figcaption>Local à skis</figcaption></figure>
+<figure><img src="../images/photo-28.jpg" alt="Local à chaussures" loading="lazy"><figcaption>Local à chaussures</figcaption></figure>
+<figure><img src="../images/photo-29.jpg" alt="Parking extérieur privé" loading="lazy"><figcaption>Parking extérieur privé</figcaption></figure>
+<figure><img src="../images/photo-30.jpg" alt="Entrée de la résidence Les Chapelles" loading="lazy"><figcaption>Entrée de la résidence Les Chapelles</figcaption></figure>
 </div>
 </div></section>
 
@@ -365,16 +376,22 @@ footer{padding:40px 0;color:var(--muted);font-size:12px;letter-spacing:.16em;tex
 </div></section>
 </main>
 <footer><div class="wrap">© 2026 Chalet Beaufort · Saint-Martin-de-Belleville, France<br><a href="#terms" style="color:inherit">Conditions générales</a> · <a href="#privacy" style="color:inherit">Politique de confidentialité</a> · <a href="#legal-notice" style="color:inherit">Mentions légales</a> · <a href="#contact" style="color:inherit">Contact</a></div></footer>
-<div id="lb"><img alt=""></div>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Visionneuse de photos"><button type="button" class="lb-x" aria-label="Fermer">×</button><span id="lb-count"></span><button type="button" class="lb-p" aria-label="Photo précédente">‹</button><figure><img alt=""><figcaption id="lb-cap"></figcaption></figure><button type="button" class="lb-n" aria-label="Photo suivante">›</button></div>
 <script>
 (function(){
 var imgs=document.querySelectorAll("#home .gal img"),lb=document.getElementById("lb"),li=lb.querySelector("img");
 if(imgs[0]){var hero=document.querySelector(".hero");hero.style.backgroundImage="linear-gradient(rgba(40,45,60,.30),rgba(50,35,28,.55)),url("+imgs[0].src+")";hero.classList.add("has-img");}
 var want=["Les chalets des Chapelles sous la neige","Vue sur la montagne depuis le salon","Jacuzzi avec vue sur la montagne","Entrée de la résidence Les Chapelles"],rg=document.getElementById("resort-gal");
 want.forEach(function(a){var m=document.querySelector('#home .gal img[alt="'+a+'"]');if(m){var f=m.closest("figure").cloneNode(true);f.querySelector("figcaption").textContent=a==="Entrée de la résidence Les Chapelles"?"Les Chapelles, Saint-Martin-de-Belleville":a;rg.appendChild(f);}});
-document.addEventListener("click",function(e){var t=e.target;if(t.tagName==="IMG"&&t.closest(".gal")){li.src=t.src;li.alt=t.alt;lb.classList.add("on");}else if(lb.contains(t)){lb.classList.remove("on");}
+var cur=[],ix=0,cap=document.getElementById("lb-cap"),cnt=document.getElementById("lb-count");
+function show(i){ix=(i+cur.length)%cur.length;var m=cur[ix];li.src=m.src;li.alt=m.alt;cap.textContent=m.alt;cnt.textContent=(ix+1)+" / "+cur.length;[1,-1].forEach(function(d){var n=cur[(ix+d+cur.length)%cur.length];if(n){var q=new Image();q.src=n.src}})}
+function openAt(g,t){cur=Array.prototype.slice.call(g.querySelectorAll("img"));show(cur.indexOf(t));lb.classList.add("on");document.body.style.overflow="hidden"}
+function closeLb(){lb.classList.remove("on");document.body.style.overflow=""}
+var sx=null;lb.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});
+lb.addEventListener("touchend",function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>50)show(ix+(dx<0?1:-1))},{passive:true});
+document.addEventListener("click",function(e){var t=e.target;if(t.tagName==="IMG"&&t.closest(".gal")){openAt(t.closest(".gal"),t);}else if(t.closest(".lb-x")||t===lb){closeLb();}else if(t.closest(".lb-n")){show(ix+1);}else if(t.closest(".lb-p")){show(ix-1);}
 var dd=document.querySelector(".dd"),b=t.closest(".ddb");if(b){var o=dd.classList.toggle("open");b.setAttribute("aria-expanded",o);}else if(!t.closest(".ddm")){dd.classList.remove("open");document.querySelector(".ddb").setAttribute("aria-expanded","false");}else{dd.classList.remove("open");}});
-document.addEventListener("keydown",function(e){if(e.key==="Escape"){lb.classList.remove("on");document.querySelector(".dd").classList.remove("open");}});
+document.addEventListener("keydown",function(e){if(lb.classList.contains("on")){if(e.key==="ArrowRight")show(ix+1);if(e.key==="ArrowLeft")show(ix-1);}if(e.key==="Escape"){closeLb();document.querySelector(".dd").classList.remove("open");}});
 var home=document.getElementById("home"),resort=document.getElementById("resort"),legal=document.getElementById("legal"),ids=["resort","village-map","ski-passes","restaurants-bars","further-information","resort-gallery"],lids=["terms","privacy","legal-notice"];
 function route(){var id=location.hash.slice(1),r=ids.indexOf(id)>-1,l=lids.indexOf(id)>-1,el=id?document.getElementById(id):null;
 home.hidden=r||l;resort.hidden=!r;legal.hidden=!l;
