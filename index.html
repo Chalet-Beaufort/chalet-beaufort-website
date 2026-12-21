@@ -214,7 +214,7 @@ footer{padding:40px 0;color:var(--muted);font-size:12px;letter-spacing:.16em;tex
 <p>Philippa / Dean Winders<br><a class="tl" href="tel:+33671648720">+33 (0) 6 71 64 87 20</a> / <a class="tl" href="tel:+33670898175">+33 (0) 6 70 89 81 75</a><br><a class="tl" href="mailto:stayat.chaletbeaufort@gmail.com">stayat.chaletbeaufort@gmail.com</a></p>
 <p class="note">The Three Valleys, including Les Menuires and Val Thorens, are within easy reach of the village.</p>
 </div>
-<form id="cf" novalidate>
+<form id="cf" action="https://formsubmit.co/stayat.chaletbeaufort@gmail.com" method="POST" novalidate><input type="hidden" name="_subject" value="Enquiry from the Chalet Beaufort website"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table"><input type="hidden" name="_next" value="https://stayat-chaletbeaufort.com/thanks.html">
 <p style="display:none"><label>Leave this empty: <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
 <div class="frow"><label>First name<input name="first_name" autocomplete="given-name" required></label><label>Last name<input name="last_name" autocomplete="family-name"></label></div>
 <label>Email<input name="email" type="email" autocomplete="email" required></label>
@@ -402,15 +402,11 @@ window.addEventListener("hashchange",route);route();
 })();
 </script>
 <script>
-(function(){var RELAY=true,f=document.getElementById("cf"),n=document.getElementById("cf-note"),to="stayat.chaletbeaufort@gmail.com";
-f.addEventListener("submit",function(e){e.preventDefault();var g=function(k){return f.elements[k].value.trim()};
-if(!g("first_name")||!g("email")||!g("message")||g("email").indexOf("@")<1){n.textContent="Please add your first name, a valid email and a message.";return}
-function viaEmail(){var body="Name: "+g("first_name")+" "+g("last_name")+"\nEmail: "+g("email")+"\nPhone: "+g("phone")+"\nArrival: "+g("arrival")+"\nDeparture: "+g("departure")+"\nGuests: "+g("guests")+"\n\n"+g("message");
-var href="mailto:"+to+"?subject="+encodeURIComponent("Enquiry from the Chalet Beaufort website")+"&body="+encodeURIComponent(body);n.innerHTML='We couldn’t send your enquiry through the form. Please <a href="'+href+'" style="color:var(--accent)">click here to email us</a>, or write to '+to+' directly.';}
-if(!RELAY||g("_honey")){if(g("_honey"))return;viaEmail();return}
-n.textContent="Sending…";
-var data={name:(g("first_name")+" "+g("last_name")).trim(),email:g("email"),phone:g("phone"),arrival:g("arrival"),departure:g("departure"),guests:g("guests"),message:g("message"),_subject:"Enquiry from the Chalet Beaufort website",_template:"table"};
-fetch("https://formsubmit.co/ajax/"+to,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)}).then(function(r){return r.json()}).then(function(j){if(String(j.success)!=="true")throw 0;f.reset();n.textContent="Thank you. Your enquiry has been sent and we will be in touch soon."}).catch(viaEmail);});})();
+(function(){var f=document.getElementById("cf"),n=document.getElementById("cf-note");
+f.addEventListener("submit",function(e){var g=function(k){return f.elements[k].value.trim()};
+if(!g("first_name")||!g("email")||!g("message")||g("email").indexOf("@")<1){e.preventDefault();n.textContent="Please add your first name, a valid email and a message.";return}
+if(g("_honey")){e.preventDefault();return}
+n.textContent="Sending…";});})();
 </script>
 <script>
 (function(){var el=document.getElementById("cal");if(!el)return;

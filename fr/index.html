@@ -214,7 +214,7 @@ footer{padding:40px 0;color:var(--muted);font-size:12px;letter-spacing:.16em;tex
 <p>Philippa / Dean Winders<br><a class="tl" href="tel:+33671648720">+33 (0) 6 71 64 87 20</a> / <a class="tl" href="tel:+33670898175">+33 (0) 6 70 89 81 75</a><br><a class="tl" href="mailto:stayat.chaletbeaufort@gmail.com">stayat.chaletbeaufort@gmail.com</a></p>
 <p class="note">Les Trois Vallées, dont Les Menuires et Val Thorens, sont facilement accessibles depuis le village.</p>
 </div>
-<form id="cf" novalidate>
+<form id="cf" action="https://formsubmit.co/stayat.chaletbeaufort@gmail.com" method="POST" novalidate><input type="hidden" name="_subject" value="Demande depuis le site Chalet Beaufort"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table"><input type="hidden" name="_next" value="https://stayat-chaletbeaufort.com/fr/merci.html">
 <p style="display:none"><label>Laissez ce champ vide : <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
 <div class="frow"><label>Prénom<input name="first_name" autocomplete="given-name" required></label><label>Nom<input name="last_name" autocomplete="family-name"></label></div>
 <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
@@ -402,15 +402,11 @@ window.addEventListener("hashchange",route);route();
 })();
 </script>
 <script>
-(function(){var RELAY=true,f=document.getElementById("cf"),n=document.getElementById("cf-note"),to="stayat.chaletbeaufort@gmail.com";
-f.addEventListener("submit",function(e){e.preventDefault();var g=function(k){return f.elements[k].value.trim()};
-if(!g("first_name")||!g("email")||!g("message")||g("email").indexOf("@")<1){n.textContent="Merci d’indiquer votre prénom, une adresse e-mail valide et un message.";return}
-function viaEmail(){var body="Nom : "+g("first_name")+" "+g("last_name")+"\nE-mail : "+g("email")+"\nTéléphone : "+g("phone")+"\nArrivée : "+g("arrival")+"\nDépart : "+g("departure")+"\nPersonnes : "+g("guests")+"\n\n"+g("message");
-var href="mailto:"+to+"?subject="+encodeURIComponent("Demande depuis le site Chalet Beaufort")+"&body="+encodeURIComponent(body);n.innerHTML='Le formulaire n’a pas pu envoyer votre demande. Merci de <a href="'+href+'" style="color:var(--accent)">cliquer ici pour nous écrire</a>, ou écrivez directement à '+to+'.';}
-if(!RELAY||g("_honey")){if(g("_honey"))return;viaEmail();return}
-n.textContent="Envoi en cours…";
-var data={name:(g("first_name")+" "+g("last_name")).trim(),email:g("email"),phone:g("phone"),arrival:g("arrival"),departure:g("departure"),guests:g("guests"),message:g("message"),_subject:"Demande depuis le site Chalet Beaufort",_template:"table"};
-fetch("https://formsubmit.co/ajax/"+to,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)}).then(function(r){return r.json()}).then(function(j){if(String(j.success)!=="true")throw 0;f.reset();n.textContent="Merci. Votre demande a bien été envoyée et nous vous répondrons bientôt."}).catch(viaEmail);});})();
+(function(){var f=document.getElementById("cf"),n=document.getElementById("cf-note");
+f.addEventListener("submit",function(e){var g=function(k){return f.elements[k].value.trim()};
+if(!g("first_name")||!g("email")||!g("message")||g("email").indexOf("@")<1){e.preventDefault();n.textContent="Merci d’indiquer votre prénom, une adresse e-mail valide et un message.";return}
+if(g("_honey")){e.preventDefault();return}
+n.textContent="Envoi en cours…";});})();
 </script>
 <script>
 (function(){var el=document.getElementById("cal");if(!el)return;
