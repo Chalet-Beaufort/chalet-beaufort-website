@@ -402,11 +402,13 @@ window.addEventListener("hashchange",route);route();
 })();
 </script>
 <script>
-(function(){var f=document.getElementById("cf"),n=document.getElementById("cf-note");
+(function(){var ENQ_URL="https://script.google.com/macros/s/AKfycbyWl5y5yEr7sOkg36VmP_2njJduCZZj2iIc8GKIWNRmvGoKohg2AAjvATWOtzMx3dc/exec";var f=document.getElementById("cf"),n=document.getElementById("cf-note");
 f.addEventListener("submit",function(e){var g=function(k){return f.elements[k].value.trim()};
 if(!g("first_name")||!g("email")||!g("message")||g("email").indexOf("@")<1){e.preventDefault();n.textContent="Merci d’indiquer votre prénom, une adresse e-mail valide et un message.";return}
 if(g("_honey")){e.preventDefault();return}
-n.textContent="Envoi en cours…";});})();
+if(!ENQ_URL)return;
+e.preventDefault();n.textContent="Envoi en cours…";
+fetch(ENQ_URL,{method:"POST",mode:"no-cors",body:new URLSearchParams(new FormData(f))}).then(function(){location.href=document.documentElement.lang==="fr"?"merci.html":"thanks.html"}).catch(function(){n.textContent="Sorry, your enquiry could not be sent. Please email stayat.chaletbeaufort@gmail.com directly."});});})();
 </script>
 <script>
 (function(){var el=document.getElementById("cal");if(!el)return;
