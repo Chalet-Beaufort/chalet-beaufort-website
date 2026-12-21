@@ -406,8 +406,7 @@ window.addEventListener("hashchange",route);route();
 f.addEventListener("submit",function(e){e.preventDefault();var g=function(k){return f.elements[k].value.trim()};
 if(!g("first_name")||!g("email")||!g("message")||g("email").indexOf("@")<1){n.textContent="Merci d’indiquer votre prénom, une adresse e-mail valide et un message.";return}
 function viaEmail(){var body="Nom : "+g("first_name")+" "+g("last_name")+"\nE-mail : "+g("email")+"\nTéléphone : "+g("phone")+"\nArrivée : "+g("arrival")+"\nDépart : "+g("departure")+"\nPersonnes : "+g("guests")+"\n\n"+g("message");
-n.textContent="Ouverture de votre messagerie… si rien ne s’ouvre, écrivez-nous directement à "+to+".";
-window.location.href="mailto:"+to+"?subject="+encodeURIComponent("Demande depuis le site Chalet Beaufort")+"&body="+encodeURIComponent(body);}
+var href="mailto:"+to+"?subject="+encodeURIComponent("Demande depuis le site Chalet Beaufort")+"&body="+encodeURIComponent(body);n.innerHTML='Le formulaire n’a pas pu envoyer votre demande. Merci de <a href="'+href+'" style="color:var(--accent)">cliquer ici pour nous écrire</a>, ou écrivez directement à '+to+'.';}
 if(!RELAY||g("_honey")){if(g("_honey"))return;viaEmail();return}
 n.textContent="Envoi en cours…";
 var data={name:(g("first_name")+" "+g("last_name")).trim(),email:g("email"),phone:g("phone"),arrival:g("arrival"),departure:g("departure"),guests:g("guests"),message:g("message"),_subject:"Demande depuis le site Chalet Beaufort",_template:"table"};

@@ -406,8 +406,7 @@ window.addEventListener("hashchange",route);route();
 f.addEventListener("submit",function(e){e.preventDefault();var g=function(k){return f.elements[k].value.trim()};
 if(!g("first_name")||!g("email")||!g("message")||g("email").indexOf("@")<1){n.textContent="Please add your first name, a valid email and a message.";return}
 function viaEmail(){var body="Name: "+g("first_name")+" "+g("last_name")+"\nEmail: "+g("email")+"\nPhone: "+g("phone")+"\nArrival: "+g("arrival")+"\nDeparture: "+g("departure")+"\nGuests: "+g("guests")+"\n\n"+g("message");
-n.textContent="Opening your email app… if nothing opens, please email us directly at "+to+".";
-window.location.href="mailto:"+to+"?subject="+encodeURIComponent("Enquiry from the Chalet Beaufort website")+"&body="+encodeURIComponent(body);}
+var href="mailto:"+to+"?subject="+encodeURIComponent("Enquiry from the Chalet Beaufort website")+"&body="+encodeURIComponent(body);n.innerHTML='We couldn’t send your enquiry through the form. Please <a href="'+href+'" style="color:var(--accent)">click here to email us</a>, or write to '+to+' directly.';}
 if(!RELAY||g("_honey")){if(g("_honey"))return;viaEmail();return}
 n.textContent="Sending…";
 var data={name:(g("first_name")+" "+g("last_name")).trim(),email:g("email"),phone:g("phone"),arrival:g("arrival"),departure:g("departure"),guests:g("guests"),message:g("message"),_subject:"Enquiry from the Chalet Beaufort website",_template:"table"};
